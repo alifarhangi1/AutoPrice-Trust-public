@@ -1,0 +1,619 @@
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+img{
+  width: 100px; 
+  max-width: 100%; /* Ensures it doesn't exceed container */
+  height: auto; /* Keeps aspect ratio */  
+}
+
+h1, p{
+  font-family: Montserrat, sans-serif;
+}
+
+.Canadians {
+  color: #FF2D2D; /* Strong red to draw attention */
+  font-family: Montserrat, sans-serif;
+  font-weight: bold; /* Make it stand out */
+  letter-spacing: 0.8px;
+  font-weight: 700;
+}
+
+.header-section, 
+.footer, 
+.info-section {
+  width: 100%;
+  min-height: 10vh; /* Ensures background scales with content */
+  padding: 2vh 0; /* Adds breathing space */
+  text-align: center;
+}
+
+
+.header-section, .info-section{
+  background-color: #ffffff;
+}
+
+
+.hero-section {
+  width: 100%;
+  min-height: 75vh; /* Allows it to expand if needed */
+  background: #283A66;
+  position: relative; /* Ensures ::before stays within bounds */ 
+  overflow: hidden; /* Prevents background from spilling out */
+  opacity: 0.9;
+  display: flex; /* Centers content */
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 5vh 0; /* Prevents cramping */
+  z-index: 1; /* Keeps hero section below */
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 30%;
+  height: 100%;
+  background-image: url('../assets/mapleleaf1.png');
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 35vw auto;
+  opacity: 0.15; /* Adjust transparency */
+  filter: brightness(0.8) contrast(1.2) blur(1px);
+  transform: rotate(45deg);
+  z-index: -1; /* Keeps it behind everything */
+
+}
+
+@media (max-width: 768px) {
+  .hero-section::before {
+    background-size: 200px auto;
+    top: -240px; /* Pushes the pseudo-element further up */
+    bottom: auto;
+    background-position: center;
+    transform: rotate(45deg);
+  }
+}
+
+.hero-text{
+  color: white;
+  font-family: Montserrat;
+  font-size: 2.5rem;
+}
+
+.logo-hero{
+  width: 100vw; 
+  max-width: 100%; /* Ensures it doesn't exceed container */
+  height: auto; /* Keeps aspect ratio */
+  margin-bottom: -35px;
+}
+
+.logo-header{
+  max-width: 100%;
+  width: 100px;
+  height: auto;
+}
+
+
+
+
+
+ .navbar{
+  height: 10vh;
+  z-index: 1030; /* Bootstrap's default navbar z-index  */
+}
+
+.navbar-collapse {
+  background-color: rgba(255, 255, 255, 0.95); /* Makes sure expanded menu is visible */
+  padding: 10px;
+  border-radius: 5px;
+} 
+
+
+.nav-text{
+  color: #283A66;
+}
+
+
+.navbar-toggler {
+  filter: invert(19%) sepia(46%) saturate(982%) hue-rotate(191deg) brightness(87%) contrast(94%);
+  margin: 5vw;
+  padding: 12px; /* Increased padding for better touch area */
+  border-radius: 5px; /* Slight rounding for a polished look */
+  background-color: rgba(255, 255, 255, 0.1); /* Subtle transparency for visibility */
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); /* Soft shadow to make it stand out */
+}
+
+
+.navbar-toggler:hover {
+  background-color: rgba(255, 255, 255, 0.2); /* Brighter on hover */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.navbar-toggler:active {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: scale(0.95);
+}
+
+
+
+
+
+.info-container{
+  background: #283A66;
+  position: relative; /* Ensures ::before stays within bounds */ 
+  overflow: hidden; /* Prevents background from spilling out */
+  opacity: 0.9;}
+
+.info-text{
+  color: #283A66;
+}
+
+.info-section{
+  position: relative;
+  overflow: hidden;
+}
+
+.info-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  opacity: 0.2; /* Adjust transparency if needed */
+  z-index: -1; /* Ensure it's behind content */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.cta-button {
+  display: inline-block;
+  background-color: #E63946; /* Brand Red */
+  color: #FFFFFF; /* White text */
+  font-size: 1.3rem; /* Slightly larger */
+  font-weight: bold;
+  padding: 10px 36px; 
+  border-radius: 50px; /* Rounded edges */
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15); /* More depth */
+  border: none;
+  outline: none;
+}
+
+.cta-button:hover {
+  background-color: #D62839; /* Slightly darker red */
+  transform: scale(1.07); /* Slight zoom-in */
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:active {
+  background-color: #B71C1C; /* Even darker on click */
+  transform: scale(0.96); /* Responsive shrink */
+}
+
+
+
+.cta-button2 {
+  display: inline-block;
+  background-color: #E63946; /* Softer red */
+  color: #FFFFFF; 
+  font-size: 1.1rem; /* Slightly smaller */
+  font-weight: 600; /* Less bold than main CTA */
+  padding: 8px 26px; /* Smaller padding */
+  border-radius: 40px; /* Rounded edges */
+  text-decoration: none;
+  transition: all 0.25s ease-in-out;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12); /* Lighter depth */
+  border: none;
+  outline: none;
+}
+
+.cta-button2:hover {
+  background-color: #D62839; /* Slightly darker on hover */
+  transform: scale(1.05); 
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+.cta-button2:active {
+  background-color: #B71C1C; 
+  transform: scale(0.95); 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+  background-color: #283A66; /* Adjust background color */
+  padding: 20px 0;
+  opacity: 0.9;
+}
+
+.logo-footer {
+  max-width: 120px;
+}
+
+footer a {
+  font-size: 28px; /* Adjust icon size */
+  color: white; /* Make icons white */
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #ccc; /* Light gray on hover */
+}
+
+
+
+
+
+
+
+
+/* Fix menu alignment */
+.navbar-toggler {
+  margin-top: 0;
+  padding: 8px; /* Reduce padding for better placement */
+}
+
+/* Reduce overall header height */
+.header {
+  padding: 5px 0; /* Tightens up space */
+}
+
+
+
+
+
+
+
+.onboarding {
+  background-color: #283A66;
+  opacity: 0.9;
+  width: 100%;
+  min-height: 75vh; /* Allows it to expand if needed */
+  color: #ffffff;            /* White text */
+
+  /* HELPED WITH OVERFLOW */
+  position: relative; /* Ensures ::before stays within bounds */ 
+  overflow: hidden; 
+}
+
+.onboarding::before{
+  content: "";
+  position: absolute;
+  bottom: -3%;
+  right: 0;
+  width: 30%;
+  height: 70%;
+  background-image: url('../assets/mapleleaf1.png');
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: contain;
+  opacity: 0.2; /* Adjust transparency */
+  filter: brightness(0.8) contrast(1.2) blur(1px);
+  transform: rotate(45deg);
+  z-index: -1; /* Keeps it behind everything */
+}
+
+.email-form {
+  width: 100%;
+  min-height: 75vh; /* Allows it to expand if needed */
+  background: #283A66;
+  position: relative; /* Ensures ::before stays within bounds */ 
+  overflow: hidden; /* Prevents background from spilling out */
+  opacity: 0.9;
+  display: flex; /* Centers content */
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 5vh 0; /* Prevents cramping */
+  z-index: 1; /* Keeps hero section below */        
+
+  /* HELPED WITH OVERFLOW */
+  position: relative; /* Ensures ::before stays within bounds */ 
+  overflow: hidden; 
+}
+
+
+
+
+
+
+
+.nav-item-active {
+  color: #283A66; /* Set the link color */
+  text-decoration: none; /* Remove underline */
+  font-weight: bold; /* Make the text stand out */
+  font-size: 1rem; /* Adjust font size */
+  transition: color 0.3s ease-in-out; /* Smooth color transition on hover */
+}
+
+.nav-item-active:hover {
+  color: #5876ba; /* Slightly darker blue for hover effect */}
+
+.nav-item-active.active {
+  color: #1A2A4D; /* Darker color for active link */
+}
+
+.nav-item-inactive {
+  color: rgba(60, 72, 97, 0.5); /* Soft, desaturated blue-gray with 50% opacity */
+  text-decoration: none; /* Remove underline */
+  font-weight: bold; /* Keep bold text */
+  font-size: 1rem; /* Consistent size */
+  cursor: default; /* Prevents hover changing to pointer */
+  pointer-events: none; /* Disables clicks */
+  transition: color 0.2s ease-in-out; /* Smooth transition */
+}
+
+
+.progress {
+  width: 100%; /* Use percentage instead of 100vw to respect container-fluid */
+  height: 4px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  margin: 0;
+  background-color: #e0e0e0;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  height: 100%;
+  transition: width 0.3s ease-in-out;
+}
+
+.skip-step {
+  position: absolute;
+  bottom: 9rem; /* Positions it a bit above the footer */
+  left: 50%;
+  transform: translateX(-50%); /* Centers it */
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+.skip-step:hover {
+  color: rgba(255, 255, 255, 1); /* Full white on hover */
+  text-decoration: underline ; /* Subtle underline to show interaction */
+}
+
+
+
+
+.footer-2{
+  opacity: 0.90;
+  background-color: #1A2A4D;
+  padding: 0%;
+  margin-top: 3vh;
+}
+
+
+.category-card {
+  background-color: #F5F5F5;        /* Light neutral bg */
+  color: #2B3A67;                  /* Bold navy text */
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-weight: 600;
+  border: 4px solid #162039;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.category-card:hover {
+  border: 2px solid #E63946;       /* Brand red border */
+  box-shadow: 0 0 12px rgba(230, 57, 70, 0.2);
+  transform: translateY(-2px);
+}
+
+.category-card:active {
+  border: 2px solid #E63946;
+  box-shadow: 0 0 8px rgba(230, 57, 70, 0.4);
+}
+
+.estimate{
+  max-width: 600px;
+  width: 100%;
+  padding: 3rem;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  color: #283A66;
+}
+
+.breakdown{
+  max-width: 600px;
+  padding: 3rem;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  color: #283A66;
+}
+
+.navbar-progress-bar .progress-bar {
+  transition: width 0.4s ease-out;
+}
+
+
+
+
+
+
+.lux-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.lux-modal {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 1rem;
+  color: #283A66;
+  padding: 2rem 3rem;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+/* MORE INFO ICON */
+
+.bi-info-circle {
+  transition: color 0.2s ease; /* smooth effect */
+}
+
+.bi-info-circle:hover {
+  color: red; /* hover color */
+}
+
+/* Tooltip container wraps the icon */
+.tooltip-container {
+  position: absolute;
+  bottom: 10px; /* distance from bottom of rectangle */
+  right: 10px;  /* distance from right of rectangle */
+  display: inline-block;
+  cursor: pointer;
+}
+
+/* Tooltip text */
+.tooltip-container .tooltip-text {
+  visibility: hidden;
+  width: max-content;
+  max-width: 200px;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 6px 10px;
+  border-radius: 6px;
+
+  /* Position above the icon */
+  position: absolute;
+  bottom: 125%; /* adjust height above icon */
+  right: 0;      /* align right edge with icon */
+  transform: none;
+
+  opacity: 0;
+  transition: opacity 0.2s;
+  z-index: 10;
+}
+
+/* Show tooltip on hover or focus */
+.tooltip-container:hover .tooltip-text,
+.tooltip-container:focus-within .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+}
+
+
+
+
+.idk{
+  color: red;
+}
+
+
+
+
+
+
+
+
+.shop-card {
+  height: 45vh;                 /* tall relative to viewport */
+  aspect-ratio: 3 / 4;          /* keeps that stood-up rectangle look */
+  background-color: #ffffff;
+  border: 1px solid #dcdcdc;
+  border-radius: 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.25s ease;
+}
+
+.shop-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transform: translateY(-3px);
+}
+
+.shop-card-verified {
+  height: 45vh;
+  aspect-ratio: 3 / 4;
+  background-color: #1f2b6c; /* APT navy */
+  border: 2px solid #e43c3c; /* red accent */
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  color: #ffffff;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.25s ease;
+}
+
+.shop-card-verified:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  transform: translateY(-3px);
+}
+
